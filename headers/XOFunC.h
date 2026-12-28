@@ -114,28 +114,28 @@ void DisplayPlatform(char *cases,
 
     printf("\n\n\n");
 
-    printf("\t\t\t\t\t       ÚÄÄÄÄÄÂÄÄÄÄÄÂÄÄÄÄÄ¿\n");
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
+    printf("\t\t\t\t\t       ÃšÃ„Ã„Ã„Ã„Ã„Ã‚Ã„Ã„Ã„Ã„Ã„Ã‚Ã„Ã„Ã„Ã„Ã„Â¿\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
 
-    printf("\t\t\t\t\t       ³  %c  ³  %c  ³  %c  ³\n",
+    printf("\t\t\t\t\t       Â³  %c  Â³  %c  Â³  %c  Â³\n",
            cases[1], cases[2], cases[3]);
 
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
-    printf("\t\t\t\t\t       ÃÄÄÄÄÄÅÄÄÄÄÄÅÄÄÄÄÄ´\n");
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
+    printf("\t\t\t\t\t       ÃƒÃ„Ã„Ã„Ã„Ã„Ã…Ã„Ã„Ã„Ã„Ã„Ã…Ã„Ã„Ã„Ã„Ã„Â´\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
 
-    printf("\t\t\t\t\t       ³  %c  ³  %c  ³  %c  ³\n",
+    printf("\t\t\t\t\t       Â³  %c  Â³  %c  Â³  %c  Â³\n",
            cases[4], cases[5], cases[6]);
 
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
-    printf("\t\t\t\t\t       ÃÄÄÄÄÄÅÄÄÄÄÄÅÄÄÄÄÄ´\n");
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
+    printf("\t\t\t\t\t       ÃƒÃ„Ã„Ã„Ã„Ã„Ã…Ã„Ã„Ã„Ã„Ã„Ã…Ã„Ã„Ã„Ã„Ã„Â´\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
 
-    printf("\t\t\t\t\t       ³  %c  ³  %c  ³  %c  ³\n",
+    printf("\t\t\t\t\t       Â³  %c  Â³  %c  Â³  %c  Â³\n",
            cases[7], cases[8], cases[9]);
 
-    printf("\t\t\t\t\t       ³     ³     ³     ³\n");
-    printf("\t\t\t\t\t       ÀÄÄÄÄÄÁÄÄÄÄÄÁÄÄÄÄÄÙ\n");
+    printf("\t\t\t\t\t       Â³     Â³     Â³     Â³\n");
+    printf("\t\t\t\t\t       Ã€Ã„Ã„Ã„Ã„Ã„ÃÃ„Ã„Ã„Ã„Ã„ÃÃ„Ã„Ã„Ã„Ã„Ã™\n");
 
     printf("\n\n\t\t\t\n\n");
 }
@@ -241,37 +241,37 @@ int MainMenu()
 
     printf("\n\n");
 
-    printf("\t\t\t\t  ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿\n");
+    printf("\t\t\t\t  ÃšÃ„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Â¿\n");
     printf("\t\t\t");
 
     textcolor(6);
-    cprintf("          ³ ///////////MENU PRINCIPAL//////////// ³");
+    cprintf("          Â³ ///////////MENU PRINCIPAL//////////// Â³");
 
     printf("\n");
-    printf("\t\t\t\t  ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´\n");
+    printf("\t\t\t\t  ÃƒÃ„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Â´\n");
     printf("\t\t\t\t  ");
 
     textcolor(10);
-    cprintf("³  [1] : JOUER                          ³");
+    cprintf("Â³  [1] : JOUER                          Â³");
 
     printf("\n\t\t\t\t  ");
 
     textcolor(9);
-    cprintf("³  [2] : Regle Du Jeu                   ³");
+    cprintf("Â³  [2] : Regle Du Jeu                   Â³");
 
     printf("\n\t\t\t\t  ");
 
     textcolor(13);
-    cprintf("³  [3] : Quitter                        ³");
+    cprintf("Â³  [3] : Quitter                        Â³");
 
     printf("\n\t\t\t\t  ");
-    printf("³                                       ³");
+    printf("Â³                                       Â³");
 
     printf("\n\t\t\t\t  ");
-    printf("³               Votre Choix:            ³");
+    printf("Â³               Votre Choix:            Â³");
 
     printf("\n\t\t\t\t  ");
-    printf("ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ");
+    printf("Ã€Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã™");
 
     printf("\n\t\t\t\t  \n");
 
