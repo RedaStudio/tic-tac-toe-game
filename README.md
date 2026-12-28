@@ -43,6 +43,7 @@ The game allows two players to compete across multiple rounds, choose their symb
 | Project type | Academic |
 | Development year | 2022 |
 | Programming language | C |
+| Compiler | Borland C++ |
 | Development environment | Code::Blocks |
 
 ---
