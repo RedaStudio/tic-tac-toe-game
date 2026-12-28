@@ -22,15 +22,15 @@ void Loading()
         // Display loading frame
         if(displayFrame == 1)
         {
-  printf("\t\t\t\t\t");printf("ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿\n");
-  printf("\t\t\t\t\t");printf("³                                       ³\n");
-  printf("\t\t\t\t\t");printf("ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ\n");
+  printf("\t\t\t\t\t");printf("ÃšÃ„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Â¿\n");
+  printf("\t\t\t\t\t");printf("Â³                                       Â³\n");
+  printf("\t\t\t\t\t");printf("Ã€Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã„Ã™\n");
   displayFrame = 0;
   sleep(3);
         }
         // Loading animation
         gotoxy(position, 10);
-        textcolor(4);cprintf("°");
+        textcolor(4);cprintf("Â°");
         position++;
   }
   printf("\n\n\n\n");
